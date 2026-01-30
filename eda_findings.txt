@@ -1,0 +1,6 @@
+EDA Findings:
+1. No missing values found in dataset.
+2. Price distribution is right skewed.
+3. Outliers detected using IQR method.
+4. Outliers handled using capping.
+5. Price highly correlated with living area, grade, and bathrooms.
